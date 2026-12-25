@@ -1,0 +1,12 @@
+Backtest: SMA20/SMA50 hourly, 180d, fee 0.25%/side, $1000/symbol
+
+BTC/USD  bars=4270  last=$65,179.12
+  bot: $4,812.79  (-3.74%)  buy&hold: $4,317.67 (-13.65%)
+  max drawdown -5.29%  |  signals 98  round trips 49  wins 12 (24.5%)
+
+ETH/USD  bars=4270  last=$1,822.9
+  bot: $4,852.74  (-2.95%)  buy&hold: $4,412.09 (-11.76%)
+  max drawdown -7.14%  |  signals 101  round trips 50  wins 11 (22.0%)
+
+COMBINED: $9,665.53 on $10,000.00 (-3.34%) over 180 days
+Paper only — this is a backtest, not a promise. No live money.

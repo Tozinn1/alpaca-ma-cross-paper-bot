@@ -1,0 +1,24 @@
+# Alpaca MA-cross bot — from @laeshaai reel Df0IhyRmR9t
+# Paper trading ONLY. Live Alpaca base URL is refused in code.
+# Strategy (exactly as in the video): BTC + ETH, 20-hour / 50-hour
+# moving-average crossover, checked once an hour. Crypto never closes.
+symbols:
+  - BTC/USD
+  - ETH/USD
+fast_ma: 20
+slow_ma: 50
+timeframe: 1Hour
+check_minutes: 60
+
+# Sizing — paper money only
+start_equity_usd: 10000.0
+trade_usd_per_symbol: 1000.0   # buy this much on a fresh bullish cross
+max_position_usd_per_symbol: 1000.0
+allow_short: false              # long-only; close on bearish cross, never short
+fee_pct: 0.0025                 # Alpaca crypto fee approx, per side, backtest only
+
+# Safety
+paper_only: true
+alpaca_base_url: https://paper-api.alpaca.markets
+alpaca_data_url: https://data.alpaca.markets
+max_daily_loss_pct: 0.05        # stop the cycle for the day if paper equity drops this much
